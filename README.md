@@ -42,7 +42,7 @@ You can run and test this project in **two ways** depending on your environment.
 
 ---
 
-## 9 Expected Outcomes & How to Test Them
+## 9 Expected Outcomes & How to Test Them..
 
 Here is the checklist of the 9 required outcomes. You can interact with each of them live:
 

@@ -71,7 +71,7 @@ Here is the checklist of the 9 required outcomes. You can interact with each of 
 - **How to test**:
   1. Go to the **Threat Intelligence** tab, select a transaction, and click **Confirm Fraud** or **False Alarm** to log analyst overrides.
   2. Navigate to the **Feedback Retraining** tab.
-  3. Click the **Retrain Engine** button. A console will log training epochs in real time, and the **Loss History** chart will animate as loss drops, updating the model parameters.
+  3. Click the **Retrain Engine** button. A console will log training epochs in real time, and the **Loss History** chart will animate as loss drops, updating the model parameters..
 
 ### 7. Model Monitoring & Data Drift
 - **What it is**: Monitoring checks to detect changes in customer spending habits (data drift) or attack profiles (concept drift).

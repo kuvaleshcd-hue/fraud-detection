@@ -2,7 +2,7 @@
 
 🔗 **Live Demo**: [https://guileless-fudge-0a947e.netlify.app/](https://guileless-fudge-0a947e.netlify.app/)
 
-An advanced, real-time AI-powered Fraud Detection System (FDS) and Explainable Neural Risk Intelligence Engine. This project is built specifically to address **Track 1, Problem Statement 2** of the Hackathon.
+An advanced, real-time AI-powered Fraud Detection System (FDS) and Explainable Neural Risk Intelligence Engine. This project is built specifically to address **Track 1, Problem Statement 2** of the Hackathon.  
 
 ## 📸 Screenshots
 

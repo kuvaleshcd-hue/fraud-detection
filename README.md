@@ -24,7 +24,7 @@ An advanced, real-time AI-powered Fraud Detection System (FDS) and Explainable N
 
 You can run and test this project in **two ways** depending on your environment. Both modes are fully functional and interactive:
 
-### Option A: Zero-Install / Sandbox Mode (Recommended for Instant Review)
+### Option A: Zero-Install / Sandbox Mode (Recommended for Instant Review). 
 1. **Navigate to the project folder.**
 2. **Double-click `index.html`** to open it directly in any modern web browser.
 3. The dashboard will automatically activate its **Simulated Hybrid ML Engine** and function 100% locally out-of-the-box (no installation, no servers, no dependencies).

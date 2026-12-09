@@ -16,7 +16,7 @@ An advanced, real-time AI-powered Fraud Detection System (FDS) and Explainable N
 ![Feedback Retraining](screenshots/feedback-retraining.png)
 
 ### Governance & Data Drift Monitoring
-![Governance & Data Drift](screenshots/governance-data-drift.png)
+![Governance & Data Drift](screenshots/governance-data-drift.png).
 
 ---
 
